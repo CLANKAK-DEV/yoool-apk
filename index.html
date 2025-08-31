@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduQuick - Test Our App</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f8f9fa;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #333;
+        }
+
+        .container {
+            max-width: 600px;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            padding: 60px 40px;
+            text-align: center;
+            margin: 20px;
+        }
+
+        .logo {
+            width: 120px;
+            height: 120px;
+            margin: 0 auto 30px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .logo img {
+            width: 120px;
+            height: 120px;
+            object-fit: contain;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            color: #1e3a8a;
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+
+        .description {
+            font-size: 1.2rem;
+            color: #6b7280;
+            line-height: 1.6;
+            margin-bottom: 40px;
+            max-width: 500px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .download-btn {
+            background: #1e3a8a;
+            color: white;
+            padding: 14px 28px;
+            border: none;
+            border-radius: 8px;
+            font-size: 1rem;
+            font-weight: 500;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            transition: all 0.2s ease;
+            min-width: 140px;
+        }
+
+        .download-btn:hover {
+            background: #1d4ed8;
+            transform: translateY(-1px);
+        }
+
+        .note {
+            margin-top: 30px;
+            font-size: 0.9rem;
+            color: #9ca3af;
+        }
+
+        .beta-tag {
+            display: inline-block;
+            background: #f97316;
+            color: white;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 40px 30px;
+                margin: 10px;
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+            
+            .description {
+                font-size: 1.1rem;
+            }
+            
+            .logo {
+                width: 100px;
+                height: 100px;
+            }
+            
+            .logo img {
+                width: 100px;
+                height: 100px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="beta-tag">BETA TEST</div>
+        
+        <div class="logo">
+            <img src="EduQuick.png" alt="EduQuick Logo">
+        </div>
+
+        <h1>EDUQUICK</h1>
+        
+        <p class="description">
+            EduQuick automatically summarizes online lessons and generates interactive quizzes tailored to the content. 
+            It helps students retain the essentials and saves teachers time while making learning more effective.
+        </p>
+
+        <a href="app.apk" class="download-btn" onclick="downloadAPK()">
+            Install APK
+        </a>
+
+        <p class="note">
+            <strong>Android 6.0+</strong> • Enable "Install from unknown sources" in settings
+        </p>
+    </div>
+
+    <script>
+        function downloadAPK() {
+            // Replace with your actual APK download link
+            alert('APK download will start soon!\n\nMake sure to enable "Install from unknown sources" in your Android settings.');
+            // window.open('your-apk-download-link.apk', '_blank');
+        }
+    </script>
+</body>
+</html>
